@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F38BE16-297B-40E8-9707-90F198007EC7}|Session1-oop\\Session1-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session1-oop\\session1-oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F38BE16-297B-40E8-9707-90F198007EC7}|Session1-oop\\Session1-oop.csproj|solutionrelative:session1-oop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|c:\\users\\el-manfy\\source\\repos\\session1-oop\\common\\enums\\permissions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|solutionrelative:common\\enums\\permissions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|c:\\users\\el-manfy\\source\\repos\\session1-oop\\common\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|solutionrelative:common\\permission.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|c:\\users\\el-manfy\\source\\repos\\session1-oop\\common\\enums\\season.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|solutionrelative:common\\enums\\season.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|c:\\users\\el-manfy\\source\\repos\\session1-oop\\common\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|solutionrelative:common\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|c:\\users\\el-manfy\\source\\repos\\session1-oop\\common\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|solutionrelative:common\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|c:\\users\\el-manfy\\source\\repos\\session1-oop\\common\\enums\\colors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|solutionrelative:common\\enums\\colors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|c:\\users\\el-manfy\\source\\repos\\session1-oop\\common\\enums\\weekdays.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12C499BA-D3D8-4601-B67D-A025BC3395C7}|Common\\Common.csproj|solutionrelative:common\\enums\\weekdays.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F38BE16-297B-40E8-9707-90F198007EC7}|Session1-oop\\Session1-oop.csproj|c:\\users\\el-manfy\\source\\repos\\session1-oop\\session1-oop\\permissions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F38BE16-297B-40E8-9707-90F198007EC7}|Session1-oop\\Session1-oop.csproj|solutionrelative:session1-oop\\permissions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Permissions.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\Enums\\Permissions.cs",
+              "RelativeDocumentMoniker": "Common\\Enums\\Permissions.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\Enums\\Permissions.cs",
+              "RelativeToolTip": "Common\\Enums\\Permissions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T10:02:09.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Permission.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\Permission.cs",
+              "RelativeDocumentMoniker": "Common\\Permission.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\Permission.cs",
+              "RelativeToolTip": "Common\\Permission.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:34:40.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\Role.cs",
+              "RelativeDocumentMoniker": "Common\\Role.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\Role.cs",
+              "RelativeToolTip": "Common\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:32:24.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\User.cs",
+              "RelativeDocumentMoniker": "Common\\User.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\User.cs",
+              "RelativeToolTip": "Common\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:30:52.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Session1-oop\\Program.cs",
+              "RelativeDocumentMoniker": "Session1-oop\\Program.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Session1-oop\\Program.cs",
+              "RelativeToolTip": "Session1-oop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T13:47:05.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Permissions.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Session1-oop\\Permissions.cs",
+              "RelativeDocumentMoniker": "Session1-oop\\Permissions.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Session1-oop\\Permissions.cs",
+              "RelativeToolTip": "Session1-oop\\Permissions.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T22:04:16.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Colors.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\Enums\\Colors.cs",
+              "RelativeDocumentMoniker": "Common\\Enums\\Colors.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\Enums\\Colors.cs",
+              "RelativeToolTip": "Common\\Enums\\Colors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T00:20:01.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Season.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\Enums\\Season.cs",
+              "RelativeDocumentMoniker": "Common\\Enums\\Season.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\Enums\\Season.cs",
+              "RelativeToolTip": "Common\\Enums\\Season.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T21:36:20.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "WeekDays.cs",
+              "DocumentMoniker": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\Enums\\WeekDays.cs",
+              "RelativeDocumentMoniker": "Common\\Enums\\WeekDays.cs",
+              "ToolTip": "C:\\Users\\EL-Manfy\\source\\repos\\Session1-oop\\Common\\Enums\\WeekDays.cs",
+              "RelativeToolTip": "Common\\Enums\\WeekDays.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-17T15:24:36.87Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
